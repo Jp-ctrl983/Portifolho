@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    padding: 48px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #1e3a8a, #0b1220);
+}
+
+.header h1 {
+    font-size: 2.4rem;
+}
+
+.header p {
+    margin-top: 8px;
+    color: #9ca3af;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 64px 20px;
+}
+
+/* HERO */
+.hero img {
+    width: 100%;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    margin-bottom: 56px;
+}
+
+/* INFO */
+.info h2,
+.gallery h2 {
+    margin-bottom: 14px;
+}
+
+.info p {
+    max-width: 760px;
+    color: #9ca3af;
+}
+
+/* GALERIA */
+.gallery {
+    margin-top: 64px;
+}
+
+.gallery .grid {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* DETALHES */
+.details {
+    margin-top: 72px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+}
+
+.details ul {
+    list-style: none;
+}
+
+.details li {
+    margin-bottom: 8px;
+    color: #d1d5db;
+}
+
+/* AÇÕES */
+.actions {
+    margin-top: 64px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background: #3b82f6;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn.secondary {
+    background: #020617;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 32px;
+    background: #020617;
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        padding: 48px 16px;
+    }
+}

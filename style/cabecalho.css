@@ -1,0 +1,86 @@
+.cabecalho {
+    background: linear-gradient(135deg, #1e3a8a, #0b1220);
+    padding: 20px 10px 20px 10px;
+}
+
+.cabecalho_tituloNome {
+    font-size: 20pt;
+    color: white;
+    text-align: center;
+}
+
+.cabecalho_sub-titulo {
+    font-size: 11.5pt;
+    color: #9ca3af;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.cabecalho_lista {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-decoration: none;
+}
+
+.cabecalho_lista-filho {
+    margin-top: 20px;
+    font-size: 10pt;
+    text-align: center;
+    padding: 8px;
+    text-decoration: none;
+    background-color: #999ca017;
+    border-radius: 7px;
+    font-weight: 600;
+
+    transition: all 1s ease;
+}
+
+.cabecalho_lista-filho:hover {
+    background-color: #999ca04d;
+}
+
+.lista_links {
+    text-decoration: none;
+    color: white;
+}
+
+@media screen and (min-width: 798px) {
+    .cabecalho {
+        padding: 20px 5px 20px 5px;
+    }
+
+    .cabecalho_tituloNome {
+        font-size: 25pt;
+        margin-top: 10px;
+    }
+
+    .cabecalho_sub-titulo {
+        font-size: 14pt;
+        margin-top: 20px;
+        margin-bottom: 5px;
+    }
+
+    .cabecalho_titulo {
+        margin-top: 10px;
+        font-size: 20pt;
+        color: white;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .cabecalho_lista {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        text-decoration: none;
+        margin-bottom: 20px;
+    }
+
+    .cabecalho_lista-filho {
+        padding: 10px 15px 10px 15px;
+        text-align: center;
+        font-size: 13pt;
+    }
+
+}
